@@ -170,7 +170,7 @@ python scripts/build_final_submission.py --out submission/final_rebuild.zip \
   --verify <repository>/best_submission/wba2026-al23-gen2robust3nv.zip
 ```
 
-A correct rebuild reports a row cosine of 1.000000 for all 40,200 rows of both files.
+A correct rebuild reports a row cosine of 1.000000 for all 40,200 rows of both file.
 
 ## Citation
 
